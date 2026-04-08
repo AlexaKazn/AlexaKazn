@@ -1,16 +1,30 @@
-## Hi there 👋
+# 👋 Hola, soy Paola
 
-<!--
-**AlexaKazn/AlexaKazn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudiante de Tecnologías de la Información 
+💻 Interesada en Administración de Base de Datos y Redes  
+🚀 Aprendiendo Linux, servidores y seguridad  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologías
+- Linux 🐧
+- HTML, CSS, JS
+- SQL server , postgree
+- Nginx, apache
+- Python
+- C#
+- Java
+- Javascript
+- Flutter
+- Vue.js
+  
+
+---
+
+## 📊 Estadísticas
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=AlexaKazn&show_icons=true&theme=radical)
+
+---
+
+## 📫 Contacto
+- Email: pn6409966@gmail.com
