@@ -1,7 +1,7 @@
 # Hola, soy Paola 👋
 
 🎓 Estudiante de Tecnologías de la Información · Ecuador  
-💻 Enfocada en **administración de bases de datos y redes**  
+💻 Enfocada en **administración de bases de datos , redes, integración de sistemas, administración de servidores**  
 🚀 Aprendiendo Linux, servidores y seguridad  
 🤝 Abierta a colaborar en proyectos de infraestructura o desarrollo web
 
@@ -34,11 +34,6 @@
 
 ---
 
-## 📊 Estadísticas
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=AlexaKazn&show_icons=true&theme=radical)
-
----
 
 ## 📫 Contacto
 
